@@ -1,0 +1,23 @@
+Environment variables and secrets
+
+.env
+.env.*
+!.env.example
+
+Python virtual environment
+
+.venv/
+venv/
+
+Python cache files
+
+pycache/
+*.py[cod]
+
+Test and tool caches
+
+.pytest_cache/
+.mypy_cache/
+
+.vscode/
+candidate_kit.zip
